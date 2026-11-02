@@ -43,6 +43,13 @@ governance:
   #                                 # seulement, sur une copie, et si l'opérateur du hub a
   #                                 # inscrit la base dans `trusted-checks` (spec hub rév. 4.3).
 
+# --- Dépendances — optionnel (spec hub rév. 4.5) ---
+
+# cites: [<autre-base>]            # les `name` des bases que celle-ci cite par
+                                   # `[libellé](<autre-base>:/<chemin>)`. « L'amont
+                                   # ignore l'aval » : le hub signale un cycle, et
+                                   # une référence vers une base absente d'ici.
+
 # --- Extensions [v1+] — ignorées par le hub v0, conservées sans effet ---
 
 tools: []

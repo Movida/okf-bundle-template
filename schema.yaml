@@ -60,3 +60,32 @@ optional:
     description: >
       Instant absolu à partir duquel le contenu est considéré comme périmé.
       Le gestionnaire le repousse à chaque re-vérification.
+
+# --- profil (spec hub rév. 4.5, § 3.5) — tout est optionnel ---
+# Ce fichier est aussi le PROFIL de la base : il dit ce que ses champs, ses
+# sections et ses tags signifient, pour que la consultation (kb_find, interface
+# web du hub) les montre et les interroge. Sans profil, tout s'affiche quand
+# même. Clés et rôles : le vocabulaire du hub, en anglais ; titres, facettes et
+# valeurs : ceux de la base, dans sa langue. Décommentez ce qui sert.
+#
+# Un champ prend un rôle — provenance, aliases, start, end, version,
+# identifier — par `role:` dans sa déclaration ci-dessus, et ses valeurs par
+# `values:`, par exemple :
+#   - name: provenance
+#     role: provenance
+#     values:
+#       interne: {label: Document interne, evidence: resource}
+#       terrain: {label: Constat d'usage}
+#
+# types:                     # les valeurs de `type` : effectifs calculés, nuls compris
+#   <Procédure>: {description: <Un mode opératoire>, paths: [/<dossier>/]}
+#
+# facets:                    # tags `facette:valeur` ; sans separator, rien n'est découpé
+#   separator: ":"
+#   <env>: {label: <Environnement>, values: {<prod>: <Production>}}
+#
+# sections:                  # titre de section → rôle : warnings, observations,
+#   <Pièges>: warnings       # upstream, procedure
+#
+# views:                     # une requête kb_find enregistrée + une sorte de rendu :
+#   - {title: <Pièges>, kind: list, filter: {section: warnings}}   # list, timeline, graph, freshness

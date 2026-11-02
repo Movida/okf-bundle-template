@@ -85,6 +85,12 @@ une copie avant chaque revue (`okf-review verify`). Une règle propre à la base
 que ces scripts ne vérifient pas s'écrit dans `GOVERNANCE.md`, jamais dans la
 skill de revue du hub, qui est générique.
 
+**Demander enfin :** des champs, des sections ou des tags ont-ils un sens que
+l'interface du hub devrait montrer — d'où vient un contenu et sa preuve, une
+section « pièges », des tags `facette:valeur`, une période ? Si oui, compléter le
+profil en fin de `schema.yaml` (rôles, `types`, `facets`, `sections`, `views`).
+Si la base citera d'autres bases, les nommer dans `cites` du manifeste.
+
 ## 7. Premier document
 
 **Demander :** quel est le premier vrai sujet à documenter ?
